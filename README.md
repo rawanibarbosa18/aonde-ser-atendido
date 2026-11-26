@@ -56,8 +56,7 @@ O desenvolvimento deste projeto permite colocar em prática conhecimentos de HTM
 
 ## Status do projeto
 
-Em desenvolvimento.
-
+concluido
 ---
 
 Desenvolvido como projeto acadêmico de Ciência da Computação.
